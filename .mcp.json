@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kiwifold": {
+      "type": "http",
+      "url": "https://kiwifold.com/mcp"
+    }
+  }
+}

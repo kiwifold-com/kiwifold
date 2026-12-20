@@ -1,0 +1,15 @@
+{
+  "name": "kiwifold",
+  "description": "The Kiwifold plugin for Claude.",
+  "owner": {
+    "name": "Kiwifold",
+    "url": "https://kiwifold.com"
+  },
+  "plugins": [
+    {
+      "name": "kiwifold",
+      "source": "./",
+      "description": "Put websites, PDFs and documents online from Claude and get a link anyone can open."
+    }
+  ]
+}

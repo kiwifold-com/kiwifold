@@ -1,0 +1,19 @@
+{
+  "name": "kiwifold",
+  "displayName": "Kiwifold",
+  "version": "1.0.0",
+  "description": "Put websites, PDFs and documents online from Claude and get a link anyone can open. Change them by chat at the same link, restore earlier versions, choose who can open them and see visitor totals.",
+  "author": {
+    "name": "Kiwifold",
+    "url": "https://kiwifold.com"
+  },
+  "homepage": "https://kiwifold.com/ai-apps",
+  "repository": "https://github.com/kiwifold-com/kiwifold",
+  "license": "MIT",
+  "keywords": ["hosting", "publish", "deploy", "static-site", "share-file", "html", "pdf", "custom-domain", "mcp"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://kiwifold.com/ai-apps",
+  "supportUrl": "https://kiwifold.com/report?about=account",
+  "privacyPolicyUrl": "https://kiwifold.com/privacy",
+  "termsOfServiceUrl": "https://kiwifold.com/terms"
+}
